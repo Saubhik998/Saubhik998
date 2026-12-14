@@ -37,16 +37,11 @@ I enjoy turning ideas into polished products—from real-time collaboration tool
 | [Multi-Agentic Blog Generation](https://github.com/Saubhik998/Multi-Agentic-Blog-Generation) | AI orchestration and content workflows |
 | [Bill Manager](https://github.com/Saubhik998/bill-manager) | React, Redux Toolkit, charts, and budgeting |
 
-## GitHub Analytics
+## Most Used Languages
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Saubhik998&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Saubhik998&layout=compact&theme=tokyonight&hide_border=true" />
-
-<br />
-
-<img src="https://streak-stats.demolab.com?user=Saubhik998&theme=tokyonight&hide_border=true" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Saubhik998&layout=compact&theme=tokyonight&hide_border=true" />
 
 </div>
 
